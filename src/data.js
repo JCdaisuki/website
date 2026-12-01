@@ -65,6 +65,13 @@ export const certificatesData = [
 
 export const workData = [
   {
+    image: "/images/valeo.webp",
+    title: "Project Manager Intern",
+    company: "Valeo (Visibility Systems)",
+    details: "● Support the Project Manager in preparing Volkswagen (VW) automotive lighting and electronics projects and tracking start-up tasks. </br> ● Assist in monitoring project performance objectives across Quality, Cost, Profitability, Delivery and Timing. </br> ● Coordinate cross-functional follow-ups, action items and project documentation across engineering and operations teams.",
+    period: "Dec. 2026 - Current"
+  },
+  {
     image: "/images/ntt.webp",
     title: "Frontend Developer Intern",
     company: "NTT Data",
